@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body {
+  @apply bg-gray-50 text-gray-900;
+}
+
+.container {
+  @apply max-w-5xl mx-auto px-4 md:px-6;
+}
+
+.card {
+  @apply bg-white border border-gray-200 rounded-xl shadow-sm;
+}
+
+.btn-primary {
+  @apply inline-flex items-center gap-2 rounded-lg bg-brand-600 px-4 py-2 text-white hover:bg-brand-700 disabled:opacity-60 disabled:cursor-not-allowed;
+}
